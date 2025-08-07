@@ -1,0 +1,22 @@
+name: pokemon_env
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pip
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - jupyterlab
+  - ipykernel
+  - joblib
+  - pyyaml
+  - pip:
+      - kagglehub
+      - pandas-profiling==3.6.6
+      - hydra-core
+      - omegaconf
+      - optuna

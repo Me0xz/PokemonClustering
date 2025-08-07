@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# PyCharm
+.idea/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+*.conda
+
+# Data & logs
+*.log
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.db
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Great Expectations
+great_expectations/uncommitted/
+
+# Outputs
+/output/
+*.pkl
